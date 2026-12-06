@@ -45,7 +45,7 @@ import {
   ResponsiveContainer
 } from 'recharts'
 
-const API_URL = 'http://localhost:8000'
+const API_URL = 'https://nexora-qpmt.onrender.com'
 const COLORS = ['#3b82f6', '#10b981', '#f59e0b', '#ef4444', '#8b5cf6', '#ec4899']
 
 function App() {
