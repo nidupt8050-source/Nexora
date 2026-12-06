@@ -13,7 +13,7 @@ from app.ai.visual_selector import select_visualizations
 from app.schemas.summary import SummaryResult
 
 app = FastAPI(
-    title="DocuVision AI",
+    title="Nexora",
     description="AI-powered document understanding platform",
     version="1.0.0"
 )
@@ -21,7 +21,7 @@ app = FastAPI(
 # Allow frontend communication
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173"],
+    allow_origins=["*"],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
